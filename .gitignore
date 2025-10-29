@@ -1,0 +1,5 @@
+*
+!jira_integration.py
+!.gitignore
+
+echo ".env" >> .gitignore
